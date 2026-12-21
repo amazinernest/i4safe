@@ -34,7 +34,7 @@ export function home() {
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <span class="badge hero-in" style="--d:0"><span class="badge-dot"></span>Registered non-profit · Osogbo, Nigeria</span>
-      <h1 class="hero-title hero-in" style="--d:1">Championing <span class="hl">safe migration${squiggle()}</span> and social justice for all.</h1>
+      <h1 class="hero-title hero-title-in">Championing <span class="hl">safe migration${squiggle()}</span> and social justice for all.</h1>
       <p class="hero-lead hero-in" style="--d:2">We combat human trafficking, irregular migration and exploitation in Nigeria through survivor support, community education and policy reform, so that migration is a choice made safely, not a risk taken out of desperation.</p>
       <div class="hero-ctas hero-in" style="--d:3">
         ${btn('Explore our work', '/focus-areas/', { variant: 'primary' })}
@@ -121,12 +121,12 @@ export function home() {
       <span class="prog-label">${icon('pin')} ${tag}</span>
     </div>
     <div class="prog-copy">
-      <span class="prog-num">0${i + 1}</span>
+      <span class="prog-num" data-n="0${i + 1}" aria-hidden="true"></span>
       <span class="chip chip-line">${p.category}</span>
       <h3 class="h3 reveal">${p.short}</h3>
       <p class="reveal">${p.excerpt}</p>
       <dl class="prog-facts reveal">${p.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
-      ${btn('Learn more', `/projects/${p.slug}/`, { variant: 'link' })}
+      ${btn(`Learn more<span class="sr-only"> about the ${p.short}</span>`, `/projects/${p.slug}/`, { variant: 'link' })}
     </div>
   </article>`;
 

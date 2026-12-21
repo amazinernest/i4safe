@@ -75,7 +75,7 @@ export function about() {
 <section class="section impact bg-ink">
   <div class="wrap">
     <div class="sec-head">${eyebrow('In numbers', 'on-dark')}<h2 class="h2 reveal">Real people. <span class="text-sun">Real change.</span></h2></div>
-    <div class="impact-visual" style="grid-template-columns:repeat(4,1fr)">${stats.map((s, i) => `<div class="stat-card s${i} reveal" style="--d:${i}"><div class="stat-num">${counter(s)}</div><p>${s.label}</p><small>${s.note}</small></div>`).join('')}</div>
+    <div class="impact-visual impact-4">${stats.map((s, i) => `<div class="stat-card s${i} reveal" style="--d:${i}"><div class="stat-num">${counter(s)}</div><p>${s.label}</p><small>${s.note}</small></div>`).join('')}</div>
   </div>
 </section>
 <section class="section">
@@ -137,7 +137,7 @@ export function youth() {
       <p>Members are young professionals and advocates from diverse fields who share a passion for social justice, human rights and community development. They serve as youth ambassadors for safe migration and social inclusion.</p>
     </div>
   </div>
-  <div class="wrap"><ul class="youth-roles" style="grid-template-columns:repeat(4,1fr);margin-top:3rem">
+  <div class="wrap"><ul class="youth-roles youth-roles-4">
     <li class="reveal"><span class="bg-coral">${icon('megaphone')}</span>Awareness campaigns</li>
     <li class="reveal"><span class="bg-primary">${icon('users')}</span>Community outreach</li>
     <li class="reveal"><span class="bg-lilac-strong">${icon('globe')}</span>Digital advocacy</li>

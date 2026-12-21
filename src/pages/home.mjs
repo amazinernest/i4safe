@@ -48,9 +48,9 @@ export function home() {
     <div class="hero-visual" aria-label="Photographs of I4SAFE programmes">
       ${blob('hero-blob', 'var(--c-sun)')}
       ${routeArt('hero-route')}
-      <figure class="hv hv-a hero-in" style="--d:2">${photo('reintegration-a', { alt: 'Returnees at the I4Safe Migration Hub reintegration training in Osogbo', eager: true, sizes: '(min-width: 1024px) 26vw, 60vw' })}</figure>
-      <figure class="hv hv-b hero-in" style="--d:3">${photo('youth-chapter', { alt: 'Inauguration of the I4SAFE Youth Chapter', eager: true, sizes: '(min-width: 1024px) 18vw, 40vw' })}</figure>
-      <figure class="hv hv-c hero-in" style="--d:4">${photo('community-dialogue', { alt: 'Participants at the Annual Community Dialogue on social justice', sizes: '(min-width: 1024px) 20vw, 45vw' })}</figure>
+      <figure class="hv hv-a hero-in" style="--d:2">${photo('gallery-01', { alt: 'Trainees at a hands-on skills session at the I4Safe Migration Hub', eager: true, sizes: '(min-width: 1024px) 26vw, 60vw' })}</figure>
+      <figure class="hv hv-b hero-in" style="--d:3">${photo('youth-chapter', { alt: 'Olayinka Boluwatife, President of the I4SAFE Youth Chapter', eager: true, sizes: '(min-width: 1024px) 18vw, 40vw', pos: '50% 28%' })}</figure>
+      <figure class="hv hv-c hero-in" style="--d:4">${photo('reintegration-a', { alt: 'Graduation of returnees from the Reintegration Project in Osogbo', sizes: '(min-width: 1024px) 20vw, 45vw' })}</figure>
       <div class="float-card fc-stat hero-in floaty" style="--d:5">
         <span class="fc-ic bg-coral">${icon('heart')}</span>
         <div><strong>2,000+</strong><small>women &amp; children supported</small></div>
@@ -68,7 +68,7 @@ export function home() {
   <div class="wrap split">
     <div class="about-visual reveal">
       ${dots('about-dots')}
-      <figure class="ab-main">${photo('hub-project', { alt: 'The I4Safe Migration Hub in Osogbo', sizes: '(min-width: 1024px) 38vw, 90vw' })}</figure>
+      <figure class="ab-main">${photo('gallery-14', { alt: 'Staff at the entrance of the I4Safe Migration Hub', sizes: '(min-width: 1024px) 38vw, 90vw' })}</figure>
       <figure class="ab-sub">${photo('germany-workshop', { alt: 'Information session on safe migration routes to Germany, Ibadan', sizes: '(min-width: 1024px) 20vw, 45vw' })}</figure>
       <div class="ab-year"><span>Since</span><strong>2022</strong><small>Registered in Nigeria</small></div>
     </div>
@@ -138,7 +138,7 @@ export function home() {
     </div>
     <div class="prog-list">
       ${progItem(hub, 0, 'Osogbo, Osun State', `<div class="pm-float bg-lilac">${bookArt()}<span>Research · Policy · Advocacy</span></div>`)}
-      ${progItem(reint, 1, 'Osogbo · Oct 2025', `<figure class="pm-sub">${photo('reintegration-b', { alt: 'Returnees receiving start-up equipment', sizes: '(min-width: 1024px) 18vw, 40vw' })}</figure>`)}
+      ${progItem(reint, 1, 'Osogbo · Oct 2025', `<figure class="pm-sub">${photo('gallery-04', { alt: 'Returnees during the business development training', sizes: '(min-width: 1024px) 18vw, 40vw' })}</figure>`)}
       ${progItem(cafe, 2, '7 states', `<div class="pm-float bg-sun">${icon('lightbulb')}<span>Coding · AI · Design · Data</span></div>`)}
     </div>
   </div>
@@ -159,7 +159,7 @@ export function home() {
           <p>${s.label}</p><small>${s.note}</small>
         </div>`).join('')}
       </div>
-      <figure class="impact-photo reveal">${photo('reintegration-b', { alt: 'Reintegration Project participants in Osogbo', sizes: '(min-width: 1024px) 30vw, 90vw' })}</figure>
+      <figure class="impact-photo reveal">${photo('gallery-11', { alt: 'Participants at an I4SAFE safe migration session', sizes: '(min-width: 1024px) 30vw, 90vw' })}</figure>
     </div>
   </div>
 </section>`;
@@ -180,7 +180,7 @@ export function home() {
     </div>
     <div class="youth-visual reveal">
       ${megaphoneArt('youth-art')}
-      <figure class="yv-main">${photo('youth-chapter', { alt: 'Members of the Youth Chapter at its inauguration', sizes: '(min-width: 1024px) 34vw, 90vw' })}</figure>
+      <figure class="yv-main">${photo('youth-chapter', { alt: 'Olayinka Boluwatife, Youth Chapter President, at the inauguration', sizes: '(min-width: 1024px) 34vw, 90vw', pos: '50% 30%' })}</figure>
       <div class="yv-stack">${youthExco.slice(1, 5).map((y) => `<figure>${photo(y.photo, { alt: y.name, sizes: '120px' })}</figure>`).join('')}</div>
       <div class="float-card yv-card floaty"><span class="fc-ic bg-sun">${icon('spark')}</span><div><strong>Inaugurated</strong><small>October 2025</small></div></div>
     </div>

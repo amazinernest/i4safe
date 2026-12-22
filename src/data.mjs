@@ -143,7 +143,7 @@ export const projects = [
     category: 'Reintegration',
     date: '2025-10-29',
     photo: 'reintegration-a',
-    photo2: 'gallery-03',
+    photo2: 'reintegration-b',
     excerpt: 'With GIZ Nigeria and the Federal Ministry of Labour and Employment, 25 returnees were trained in business development and digital marketing in Osogbo.',
     body: [
       'One of the cardinal activities of our organisation is building the capacity of survivors of human trafficking and irregular migration to support their sustainable reintegration into society.',
@@ -192,7 +192,7 @@ export const projects = [
     short: 'Youth Digital Café',
     category: 'Digital Café',
     date: '2025-10-29',
-    photo: 'gallery-14',
+    photo: 'digital-cafe',
     excerpt: 'Digital skills for 2,000 young people and women in vulnerable communities across seven states, as an alternative to irregular migration.',
     body: [
       'The Youth Digital Café is one of the initiatives of the I4Safe Migration Hub, established to empower 2,000 young people and women living in vulnerable communities across Oyo, Osun, Ogun, Ondo, Ekiti, Kwara and Jigawa states.',

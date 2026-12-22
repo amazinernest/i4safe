@@ -152,7 +152,7 @@ function footer() {
       <div class="fb-links"><a href="/privacy/">Privacy policy</a><a href="/contact/">Contact</a><button class="to-top" data-to-top aria-label="Back to top">${icon('arrowUp')}</button></div>
     </div>
   </div>
-  <div class="footer-word" aria-hidden="true"></div>
+  <div class="footer-word" aria-hidden="true">I4SAFE</div>
 </footer>`;
 }
 

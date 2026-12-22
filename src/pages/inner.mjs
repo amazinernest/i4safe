@@ -229,7 +229,6 @@ export function projectsIndex() {
       <button type="button" data-f="all" aria-pressed="true">All</button>
       ${focusAreas.map((f) => `<button type="button" data-f="${f.slug}" aria-pressed="false">${f.title}</button>`).join('')}
     </div>
-    <h2 class="sr-only">All projects and news</h2>
     <p class="sr-only" aria-live="polite" data-filter-count></p>
     <div class="proj-grid">
       ${sorted.map((p, i) => newsCard(p, i === 0 ? 'lg' : '').replace('<article class="news-card', `<article data-cat="${p.focus.join(' ')}" class="news-card`)).join('')}

@@ -224,14 +224,12 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 @media (prefers-reduced-motion: no-preference) {
   .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity var(--t-slow) var(--ease), transform var(--t-slow) var(--ease); transition-delay: calc(var(--d, 0) * 90ms); }
   .js .reveal.in { opacity: 1; transform: none; }
-  .js .hero-title-in { animation: titleIn 1s var(--ease) both; }
   .js .hero-in { opacity: 0; transform: translateY(24px); animation: heroIn 1s var(--ease) forwards; animation-delay: calc(var(--d) * 110ms + 100ms); }
   .floaty { animation: heroIn 1s var(--ease) forwards, float 6s ease-in-out infinite 1.6s !important; }
   .floaty.slow { animation-duration: 1s, 8s !important; }
   .sparkle { animation: twinkle 3.6s ease-in-out infinite; }
 }
 @keyframes heroIn { to { opacity: 1; transform: none; } }
-@keyframes titleIn { from { transform: translateY(18px); } }
 @keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
 @keyframes twinkle { 0%, 100% { transform: scale(1) rotate(0); } 50% { transform: scale(.8) rotate(20deg); } }
 
@@ -353,7 +351,6 @@ figure img, figure .ph { width: 100%; height: 100%; object-fit: cover; }
 .prog.flip .pm-sub { right: auto; left: -4%; }
 .prog-label { position: absolute; left: 1.2rem; top: 1.2rem; display: inline-flex; align-items: center; gap: .35rem; padding: .45rem .85rem; border-radius: var(--r-pill); background: rgba(255, 255, 255, .94); font-size: var(--fs-xs); font-weight: 700; color: var(--c-ink); box-shadow: var(--shadow-sm); }
 .prog-label .ic { width: 15px; height: 15px; color: var(--c-coral); }
-.prog-num::before { content: attr(data-n); }
 .prog-num { display: block; font-size: clamp(3rem, 2rem + 3vw, 5rem); font-weight: 800; line-height: 1; color: transparent; -webkit-text-stroke: 1.5px var(--c-line); margin-bottom: .5rem; }
 .prog-copy .chip { margin-bottom: 1rem; }
 .prog-copy h3 { margin-bottom: 1rem; }
@@ -437,11 +434,9 @@ figure img, figure .ph { width: 100%; height: 100%; object-fit: cover; }
 .story-meta span { color: var(--c-muted); }
 .story-link { display: inline-flex; gap: .4rem; align-items: center; margin-top: 1rem; font-weight: 700; color: var(--c-primary); text-decoration: none; font-size: var(--fs-sm); }
 .car-dots { display: flex; justify-content: center; gap: .5rem; margin-top: 1.75rem; }
-.car-dots { gap: 0; }
-.car-dots button { width: 28px; height: 28px; display: grid; place-items: center; }
-.car-dots button::before { content: ''; width: 10px; height: 10px; border-radius: var(--r-pill); background: rgba(19, 35, 43, .25); transition: width var(--t-med) var(--ease), background var(--t-fast); }
-.car-dots button[aria-current="true"] { width: 44px; }
-.car-dots button[aria-current="true"]::before { width: 32px; background: var(--c-ink); }
+.car-dots button { width: 10px; height: 10px; border-radius: var(--r-pill); background: rgba(19, 35, 43, .2); transition: width var(--t-med) var(--ease), background var(--t-fast); position: relative; }
+.car-dots button::after { content: ''; position: absolute; inset: -12px; }
+.car-dots button[aria-current="true"] { width: 32px; background: var(--c-ink); }
 @media (max-width: 700px) { .story { grid-template-columns: 1fr; } .story-media { min-height: 0; aspect-ratio: 16 / 10; } }
 
 /* ---------- NEWS ---------- */
@@ -549,7 +544,6 @@ figure img, figure .ph { width: 100%; height: 100%; object-fit: cover; }
 .fb-links a { text-decoration: none; } .fb-links a:hover { color: #fff; }
 .to-top { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--c-sun); color: var(--c-ink); transition: transform var(--t-fast); }
 .to-top:hover { transform: translateY(-3px); }
-.footer-word::before { content: "I4SAFE"; }
 .footer-word { font-size: clamp(5rem, 20vw, 19rem); font-weight: 800; letter-spacing: -.06em; line-height: .78; color: rgba(255, 255, 255, .035); text-align: center; user-select: none; margin-bottom: -.06em; }
 @media (max-width: 1100px) { .footer-grid { grid-template-columns: 1fr 1fr 1fr; } .footer-about { grid-column: 1 / -1; } }
 @media (max-width: 760px) { .footer-cta { grid-template-columns: 1fr; } .footer-grid { grid-template-columns: 1fr 1fr; } .f-contact { grid-column: 1 / -1; } }
